@@ -1,0 +1,7 @@
+HYPOTHESIS TESTING RESULTS (alpha = 0.05)
+1. Welch t-test (North vs South Total_Sales): t=0.1299, p=0.8972 -> Fail to reject H0
+2. ANOVA (Total_Sales by Region): F=2.1644, p=0.0972 -> Fail to reject H0
+3. ANOVA (Total_Sales by Product): F=2.0508, p=0.0934 -> Fail to reject H0
+4. Welch t-test (MonthlyCharges Churned vs Retained): t=2.6464, p=0.0101 -> Reject H0
+5. Welch t-test (Tenure Churned vs Retained): t=-34.5349, p=2.430569e-34 -> Reject H0
+6. Chi-Square (Contract vs Churn): chi2=27.7153, dof=2, p=9.591400e-07 -> Reject H0
